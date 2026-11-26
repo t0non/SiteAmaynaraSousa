@@ -1,22 +1,22 @@
 /* Nota do Google no hero */
-.am-hero-rating{display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(225,195,145,.45);color:#FCF8F2!important;text-decoration:none;font:500 13px/1 "Inter",sans-serif;backdrop-filter:blur(3px);transition:background .2s}
+.am-hero-rating{display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(192,206,164,.45);color:#f8faf4!important;text-decoration:none;font:500 13px/1 "Inter",sans-serif;backdrop-filter:blur(3px);transition:background .2s}
 .am-hero-rating:hover{background:rgba(255,255,255,.2)}
 .am-hero-rating svg{width:16px;height:16px}
 .am-hero-rating .am-stars{color:#F2C14E;letter-spacing:1px;font-size:13px}
 .am-hero-rating b{font-weight:700}
-@media(max-width:767px){.am-hero-rating{background:rgba(255,255,255,.75);border-color:#CFA463;color:#2E2216!important}}
+@media(max-width:767px){.am-hero-rating{background:rgba(255,255,255,.75);border-color:#95ad67;color:#252c1b!important}}
 
 /* FAQ da home */
-.fq-sec{background:#F7F5F1;padding:72px 20px;font-family:"Inter","Montserrat",sans-serif;color:#1F282E}
+.fq-sec{background:#f5f7f1;padding:72px 20px;font-family:"Inter","Montserrat",sans-serif;color:#1F282E}
 .fq-inner{max-width:820px;margin:0 auto}
 .fq-title{margin:0 0 8px;text-align:center;font:700 36px/1.2 "Inter",sans-serif;letter-spacing:-.04em}
-.fq-title span{background:var(--am-700,#7A5527);color:#fff;padding:0 .12em}
+.fq-title span{background:var(--am-700,#5b6b3a);color:#fff;padding:0 .12em}
 .fq-sub{margin:0 0 28px;text-align:center;color:#4A4F53;font-size:16px}
-.fq-list details{background:#fff;border:1px solid #ECE6DC;border-radius:10px;padding:0 20px;margin-bottom:10px;transition:border-color .2s}
-.fq-list details[open]{border-color:#D9C4A2}
+.fq-list details{background:#fff;border:1px solid #e7ecdc;border-radius:10px;padding:0 20px;margin-bottom:10px;transition:border-color .2s}
+.fq-list details[open]{border-color:#c4d1aa}
 .fq-list summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;font:600 17px/1.4 "Inter",sans-serif}
 .fq-list summary::-webkit-details-marker{display:none}
-.fq-list summary::after{content:"+";flex:none;font:400 24px/1 "Inter",sans-serif;color:var(--am-600,#9C6E32);transition:transform .2s}
+.fq-list summary::after{content:"+";flex:none;font:400 24px/1 "Inter",sans-serif;color:var(--am-600,#77884a);transition:transform .2s}
 .fq-list details[open] summary::after{transform:rotate(45deg)}
 .fq-list details p{margin:0 0 18px;color:#3A3F43;font-size:16px;line-height:1.6}
 @media(max-width:767px){.fq-sec{padding:52px 16px}.fq-title{font-size:28px}.fq-list summary{font-size:16px}}
@@ -29,18 +29,18 @@
 .am-hero-rating{align-self:flex-start;width:fit-content;max-width:100%}
 
 /* Selo de avaliação no hero (formato card) */
-.am-rating-card{display:inline-flex!important;align-items:center;gap:16px;margin-top:18px;padding:12px 20px 12px 16px!important;border-radius:16px!important;background:#FFFFFF!important;border:1px solid #EFE6D8!important;box-shadow:0 14px 30px -16px rgba(0,0,0,.45);backdrop-filter:none!important;color:#1F1A14!important;width:fit-content;max-width:100%}
+.am-rating-card{display:inline-flex!important;align-items:center;gap:16px;margin-top:18px;padding:12px 20px 12px 16px!important;border-radius:16px!important;background:#FFFFFF!important;border:1px solid #e6ecdb!important;box-shadow:0 14px 30px -16px rgba(0,0,0,.45);backdrop-filter:none!important;color:#1b1f16!important;width:fit-content;max-width:100%}
 .am-rating-card:hover{transform:translateY(-1px);box-shadow:0 18px 34px -16px rgba(0,0,0,.5)}
 .am-rating-card .rc-left{display:flex;flex-direction:column;align-items:center;gap:5px;flex:none}
 .am-rating-card .rc-left svg{width:34px;height:34px}
 .am-rating-card .rc-stars{color:#F4B400;font-size:13px;letter-spacing:2px;line-height:1}
 .am-rating-card .rc-right{display:flex;flex-direction:column;gap:4px}
-.am-rating-card .rc-right b{font:700 16px/1.2 "Inter",sans-serif;color:#1F1A14}
-.am-rating-card .rc-right span{font:500 13px/1.35 "Inter",sans-serif;color:#7A6550}
+.am-rating-card .rc-right b{font:700 16px/1.2 "Inter",sans-serif;color:#1b1f16}
+.am-rating-card .rc-right span{font:500 13px/1.35 "Inter",sans-serif;color:#616e48}
 @media(max-width:767px){.am-rating-card{padding:10px 16px 10px 12px!important;gap:12px}.am-rating-card .rc-right b{font-size:15px}}
 
 /* CTAs pulsando de leve (anel suave que se expande), todas as páginas */
-@keyframes am-pulse{0%{box-shadow:0 8px 20px -10px rgba(46,34,22,.55),0 0 0 0 rgba(189,137,65,.42)}70%{box-shadow:0 8px 20px -10px rgba(46,34,22,.55),0 0 0 11px rgba(189,137,65,0)}100%{box-shadow:0 8px 20px -10px rgba(46,34,22,.55),0 0 0 0 rgba(189,137,65,0)}}
+@keyframes am-pulse{0%{box-shadow:0 8px 20px -10px rgba(37,44,27,.55),0 0 0 0 rgba(126,149,80,.42)}70%{box-shadow:0 8px 20px -10px rgba(37,44,27,.55),0 0 0 11px rgba(126,149,80,0)}100%{box-shadow:0 8px 20px -10px rgba(37,44,27,.55),0 0 0 0 rgba(126,149,80,0)}}
 @keyframes am-pulse-wa{0%{box-shadow:0 0 0 0 rgba(31,175,85,.45)}70%{box-shadow:0 0 0 10px rgba(31,175,85,0)}100%{box-shadow:0 0 0 0 rgba(31,175,85,0)}}
 .elementor-widget-button .elementor-button,.pw-cta,.sp-btn,.sv-more{animation:am-pulse 2.8s ease-out infinite}
 .am-sticky-wa{animation:am-pulse-wa 2.8s ease-out infinite}
@@ -53,8 +53,8 @@
 
 /* FAQ com fundo branco */
 .fq-sec{background:#fff!important}
-.fq-list details{background:#FBF9F6}
-.fq-list details[open]{background:#fff;box-shadow:0 12px 26px -20px rgba(46,34,22,.45)}
+.fq-list details{background:#f9fbf6}
+.fq-list details[open]{background:#fff;box-shadow:0 12px 26px -20px rgba(37,44,27,.45)}
 
 /* parágrafo de palavras-chave da home */
 .am-kw{margin-top:14px!important}
@@ -64,7 +64,7 @@
  .elementor-element-fd848fb{margin-bottom:128px!important}
  .elementor-element-fd848fb .elementor-element-5541311{position:static!important}
  .elementor-element-fd848fb .am-rating-card{position:absolute!important;left:20px;right:20px;bottom:-112px;margin:0!important;width:auto!important;max-width:none;justify-content:flex-start;z-index:3;
-  background:#fff!important;box-shadow:0 14px 30px -16px rgba(46,34,22,.45)!important}
+  background:#fff!important;box-shadow:0 14px 30px -16px rgba(37,44,27,.45)!important}
 }
 
 /* celular: botão do topo centralizado */
@@ -81,7 +81,7 @@ body.am-wa-hide .elementor-element-f726a6a{opacity:0!important;transform:transla
  .elementor-element-fd848fb{margin-bottom:0!important}
  .elementor-element-fd848fb .am-rating-card{left:16px!important;right:auto!important;bottom:150px!important;width:min(46vw,172px)!important;
   flex-direction:column;align-items:flex-start!important;gap:7px!important;padding:11px 12px!important;border-radius:14px!important;
-  background:rgba(255,255,255,.94)!important;box-shadow:0 12px 26px -14px rgba(46,34,22,.55)!important}
+  background:rgba(255,255,255,.94)!important;box-shadow:0 12px 26px -14px rgba(37,44,27,.55)!important}
  .elementor-element-fd848fb .am-rating-card .rc-left{flex-direction:row;gap:7px;align-items:center}
  .elementor-element-fd848fb .am-rating-card .rc-left svg{width:20px;height:20px}
  .elementor-element-fd848fb .am-rating-card .rc-stars{font-size:11px;letter-spacing:1px}
@@ -95,12 +95,12 @@ body.am-wa-hide .elementor-element-f726a6a{opacity:0!important;transform:transla
  .elementor-element-fd848fb .am-rating-card{left:20px!important;bottom:120px!important;width:auto!important;max-width:200px;
   flex-direction:row!important;align-items:center!important;gap:10px!important;padding:9px 13px 9px 10px!important;border-radius:12px!important;
   background:rgba(255,255,255,.82)!important;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
-  border:1px solid rgba(225,195,145,.55)!important;box-shadow:0 8px 20px -12px rgba(46,34,22,.45)!important}
+  border:1px solid rgba(192,206,164,.55)!important;box-shadow:0 8px 20px -12px rgba(37,44,27,.45)!important}
  .elementor-element-fd848fb .am-rating-card .rc-left{flex-direction:column;gap:3px;align-items:center}
  .elementor-element-fd848fb .am-rating-card .rc-left svg{width:22px;height:22px}
  .elementor-element-fd848fb .am-rating-card .rc-stars{font-size:8.5px;letter-spacing:.5px}
- .elementor-element-fd848fb .am-rating-card .rc-right{padding-left:10px;border-left:1px solid rgba(143,98,43,.2)}
- .elementor-element-fd848fb .am-rating-card .rc-right b{font-size:11.5px!important;font-weight:600!important;line-height:1.3;color:#2E2216}
+ .elementor-element-fd848fb .am-rating-card .rc-right{padding-left:10px;border-left:1px solid rgba(107,124,67,.2)}
+ .elementor-element-fd848fb .am-rating-card .rc-right b{font-size:11.5px!important;font-weight:600!important;line-height:1.3;color:#252c1b}
  .elementor-element-fd848fb .am-rating-card .rc-right span{display:none}
 }
 @media(max-width:767px){.elementor-element-fd848fb .am-rating-card{bottom:175px!important;max-width:210px}.elementor-element-fd848fb .am-rating-card .rc-right b{font-size:11px!important;min-width:132px}}
@@ -135,7 +135,7 @@ h1.am-hero-name{margin:0!important}
 
 /* FAQ: chamada final em primeira pessoa */
 .fq-help{margin:22px 0 0;text-align:center;font:500 15px/1.6 "Montserrat",sans-serif;color:#5A5048}
-.fq-help a{color:var(--am-700,#7A5527);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.fq-help a{color:var(--am-700,#5b6b3a);font-weight:700;text-decoration:underline;text-underline-offset:3px}
 
 /* botão do topo: texto branco e maior (computador e celular) */
 .elementor-385 .elementor-element-fd848fb .elementor-element-6654193 .elementor-button,
@@ -159,9 +159,9 @@ h1.am-hero-name{margin:0!important}
 
 /* seção "Médica de família em BH": mesma tipografia da linha de identidade do topo (Inter, espaçamento justo) */
 .dv-sec .elementor-element-234d74a .dv-title .elementor-heading-title{font-family:"Inter","Montserrat",sans-serif!important;font-weight:500!important;letter-spacing:-.05em!important}
-.dv-sec .local-specialty{font-family:"Inter","Montserrat",sans-serif!important;font-weight:400!important;text-transform:uppercase;letter-spacing:-.04em!important;font-size:19px!important;color:var(--am-600,#9C6E32)!important}
+.dv-sec .local-specialty{font-family:"Inter","Montserrat",sans-serif!important;font-weight:400!important;text-transform:uppercase;letter-spacing:-.04em!important;font-size:19px!important;color:var(--am-600,#77884a)!important}
 .dv-sec .elementor-element-dc8c00b p{font-family:"Inter","Montserrat",sans-serif!important;font-weight:400!important;font-size:17px!important;line-height:1.7!important;letter-spacing:-.02em!important;color:#3A3530!important}
-.dv-sec .elementor-element-dc8c00b p strong{font-weight:600!important;color:#2E2216}
+.dv-sec .elementor-element-dc8c00b p strong{font-weight:600!important;color:#252c1b}
 @media(max-width:767px){.dv-sec .local-specialty{font-size:15px!important}.dv-sec .elementor-element-dc8c00b p{font-size:15.5px!important}}
 
 /* subheadline do topo na mesma tipografia da identidade (Inter, espaçamento justo) */
@@ -209,10 +209,10 @@ body .dv-sec .elementor-element-234d74a .dv-title .elementor-heading-title,body 
 body .elementor-element-bfdbf4e .elementor-button,body .elementor-element-bfdbf4e .elementor-button .elementor-button-text{color:#fff!important}
 
 /* rótulos "O que você sente / Como eu ajudo" no estilo da linha de identidade (Inter, maiúsculas, espaçamento justo) */
-body .sv-pain .sv-row b{font-family:"Inter","Montserrat",sans-serif!important;font-weight:400!important;font-size:14px!important;letter-spacing:-.04em!important;text-transform:uppercase!important;line-height:1.3!important;color:#E1C391!important}
+body .sv-pain .sv-row b{font-family:"Inter","Montserrat",sans-serif!important;font-weight:400!important;font-size:14px!important;letter-spacing:-.04em!important;text-transform:uppercase!important;line-height:1.3!important;color:#c0cea4!important}
 
 /* "Saiba mais" dos cards no estilo da linha de identidade */
-body .sv-pain .sv-more{font-family:"Inter","Montserrat",sans-serif!important;font-weight:400!important;font-size:14px!important;letter-spacing:-.04em!important;text-transform:uppercase!important;color:#E1C391!important}
+body .sv-pain .sv-more{font-family:"Inter","Montserrat",sans-serif!important;font-weight:400!important;font-size:14px!important;letter-spacing:-.04em!important;text-transform:uppercase!important;color:#c0cea4!important}
 
 /* faixa dourada "Atendimento particular presencial e online" no estilo da linha de identidade */
 body .elementor-element-f8e180a .elementor-heading-title{font-family:"Inter","Montserrat",sans-serif!important;font-weight:400!important;font-size:19px!important;letter-spacing:-.04em!important;text-transform:uppercase!important}
@@ -233,11 +233,11 @@ html body .elementor-button[class][class], html body .elementor-button[class] .e
 html body .sv-wa span:not(#am-x){font-family:"Albert Sans","Montserrat",sans-serif!important;font-weight:700!important;letter-spacing:normal!important}
 
 /* título dos depoimentos com grifo (igual aos outros títulos) */
-body .elementor-element-e3c834f .elementor-heading-title span{background:var(--am-700,#7A5527);color:#fff;padding:0 .12em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+body .elementor-element-e3c834f .elementor-heading-title span{background:var(--am-700,#5b6b3a);color:#fff;padding:0 .12em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 
 /* "Conheça a Dra." com grifo dourado (o fundo da seção já é marrom) */
-body .elementor-element-275740f .elementor-heading-title span{background:#D4A65A;color:#2E2216;padding:0 .12em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-body .elementor-element-275740f .elementor-heading-title span{color:#fff!important;background:#BD8941!important}
+body .elementor-element-275740f .elementor-heading-title span{background:#94ac64;color:#252c1b;padding:0 .12em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+body .elementor-element-275740f .elementor-heading-title span{color:#fff!important;background:#7e9550!important}
 
 /* headline do topo: Plus Jakarta Sans (fina em cima, forte embaixo) */
 html body .elementor-385 .elementor-element-fd848fb .am-hl:not(#am-x),

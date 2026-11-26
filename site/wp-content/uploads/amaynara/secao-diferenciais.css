@@ -1,8 +1,8 @@
 /* Seção "Diferenciais do Atendimento" — estrutura baseada na 2ª seção de dradenisevillani.com.br,
    adaptada à paleta e à tipografia do site da Dra. Amaynara. Ajuste as cores aqui. */
 .dv-sec{
-  --dv-bg:#FCF8F2; --dv-box:#F6EEE2; --dv-ink:#573C1D; --dv-card:#7A5527; --dv-card-ink:#FCF8F2;
-  --dv-card-muted:#EEDDC4; --dv-accent:#9C6E32; --dv-font:"Montserrat",sans-serif;
+  --dv-bg:#f8faf4; --dv-box:#eef2e6; --dv-ink:#414d29; --dv-card:#5b6b3a; --dv-card-ink:#f8faf4;
+  --dv-card-muted:#dde4ce; --dv-accent:#77884a; --dv-font:"Montserrat",sans-serif;
 }
 .dv-sec .elementor-element.elementor-element-32e621b{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;--gap:0px 0px;--row-gap:0px;--column-gap:0px;--padding-top:60px;--padding-bottom:60px;--padding-left:20px;--padding-right:20px;background-color:var(--dv-bg)}
 .dv-sec .elementor-element.elementor-element-234d74a{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px}

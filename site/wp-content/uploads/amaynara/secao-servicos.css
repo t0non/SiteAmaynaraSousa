@@ -2,29 +2,29 @@
 .sv-sec{background:#FFFFFF;padding:64px 20px;font-family:"Inter","Montserrat",sans-serif}
 .sv-inner{max-width:1000px;margin:0 auto}
 .sv-title{margin:0 0 28px;text-align:center;font:600 36px/1.2 "Inter","Montserrat",sans-serif;letter-spacing:-.04em;color:#1F282E}
-.sv-title span{background:var(--am-700,#7A5527);color:#FFFFFF;padding:0 .12em}
+.sv-title span{background:var(--am-700,#5b6b3a);color:#FFFFFF;padding:0 .12em}
 .sv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .sv-card{border-radius:8px;padding:28px 28px 30px;display:flex;flex-direction:column;gap:26px}
-.sv-dark{background-image:linear-gradient(140deg,#6B4A24 0%,#3A2A19 100%);background-color:#4A341C;color:#FFFFFF}
-.sv-light{background:#F2F0EB;color:#1F282E}
+.sv-dark{background-image:linear-gradient(140deg,#4f5e32 0%,#2c3520 100%);background-color:#3a4527;color:#FFFFFF}
+.sv-light{background:#f0f2eb;color:#1F282E}
 .sv-top{display:flex;align-items:center;justify-content:space-between}
-.sv-badge{display:inline-block;padding:5px 11px;border-radius:4px;background:var(--am-600,#9C6E32);color:#FFFFFF;font:600 13px/1.2 "Inter",sans-serif}
+.sv-badge{display:inline-block;padding:5px 11px;border-radius:4px;background:var(--am-600,#77884a);color:#FFFFFF;font:600 13px/1.2 "Inter",sans-serif}
 .sv-top svg{width:36px;height:36px;fill:none;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
 .sv-dark .sv-top svg{stroke:#FFFFFF}
 .sv-light .sv-top svg{stroke:#1F282E}
-.sv-body{border-left:3px solid var(--am-500,#BD8941);padding-left:14px;display:flex;flex-direction:column;gap:22px;flex:1}
+.sv-body{border-left:3px solid var(--am-500,#7e9550);padding-left:14px;display:flex;flex-direction:column;gap:22px;flex:1}
 .sv-body h3{margin:0;font:500 23px/1.3 "Inter","Montserrat",sans-serif;letter-spacing:-.02em;color:inherit;min-height:2.6em}
 .sv-body p{margin:0;font:400 15.5px/1.7 "Inter","Montserrat",sans-serif;color:inherit}
-.sv-dark .sv-body p{color:#F1ECE4}
+.sv-dark .sv-body p{color:#edf1e4}
 .sv-light .sv-body p{color:#3A3F43}
 @media(max-width:1024px){.sv-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:767px){.sv-sec{padding:44px 16px}.sv-title{font-size:28px}.sv-grid{grid-template-columns:1fr}.sv-body h3{min-height:0;font-size:21px}}
 /* link para a página de cada serviço (o card inteiro fica clicável) */
 .sv-card{position:relative;transition:transform .25s,box-shadow .25s}
-.sv-card:hover{transform:translateY(-3px);box-shadow:0 18px 34px -22px rgba(46,34,22,.6)}
+.sv-card:hover{transform:translateY(-3px);box-shadow:0 18px 34px -22px rgba(37,44,27,.6)}
 .sv-more{margin-top:auto;font:600 14px/1 "Inter",sans-serif;text-decoration:none;color:inherit;display:inline-flex;gap:6px;align-items:center}
-.sv-dark .sv-more{color:#E1C391}
-.sv-light .sv-more{color:var(--am-700,#7A5527)}
+.sv-dark .sv-more{color:#c0cea4}
+.sv-light .sv-more{color:var(--am-700,#5b6b3a)}
 .sv-more::after{content:"";position:absolute;inset:0;border-radius:8px}
 .sv-card:hover .sv-more span{transform:translateX(3px)}
 .sv-more span{transition:transform .2s}
@@ -32,12 +32,12 @@
 /* ícones dos cards: selo arredondado no tom dourado da marca */
 .sv-top svg{box-sizing:border-box;width:58px;height:58px;padding:14px;border-radius:16px;stroke-width:1.6;flex:0 0 auto;
  transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s ease,background .35s ease}
-.sv-dark .sv-top svg{stroke:#E8CB97;background:linear-gradient(145deg,rgba(232,203,151,.24) 0%,rgba(232,203,151,.07) 100%);
- border:1px solid rgba(232,203,151,.42);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 10px 22px -12px rgba(0,0,0,.55)}
-.sv-light .sv-top svg{stroke:#FFFFFF;background:linear-gradient(135deg,#D4A65A 0%,#BD8941 50%,#8F622B 100%);
- border:1px solid rgba(143,98,43,.25);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 12px 22px -12px rgba(143,98,43,.75)}
+.sv-dark .sv-top svg{stroke:#c6d3ac;background:linear-gradient(145deg,rgba(198,211,172,.24) 0%,rgba(198,211,172,.07) 100%);
+ border:1px solid rgba(198,211,172,.42);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 10px 22px -12px rgba(0,0,0,.55)}
+.sv-light .sv-top svg{stroke:#FFFFFF;background:linear-gradient(135deg,#94ac64 0%,#7e9550 50%,#6b7c43 100%);
+ border:1px solid rgba(107,124,67,.25);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 12px 22px -12px rgba(107,124,67,.75)}
 .sv-card:hover .sv-top svg{transform:translateY(-3px) rotate(-4deg)}
-.sv-dark:hover .sv-top svg{background:linear-gradient(145deg,rgba(232,203,151,.34) 0%,rgba(232,203,151,.12) 100%)}
+.sv-dark:hover .sv-top svg{background:linear-gradient(145deg,rgba(198,211,172,.34) 0%,rgba(198,211,172,.12) 100%)}
 @media(max-width:767px){.sv-top svg{width:52px;height:52px;padding:12px;border-radius:14px}}
 
 /* formato "dor → como a médica ajuda" */
@@ -46,13 +46,13 @@
 .sv-pain .sv-body h3{min-height:0;font-family:"Albert Sans","Inter",sans-serif;font-weight:600;font-size:23px;line-height:1.25}
 .sv-pain .sv-row{font:400 15px/1.65 "Montserrat",sans-serif!important}
 .sv-pain .sv-row b{font-weight:700;display:block;margin-bottom:2px;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase}
-.sv-dark.sv-pain .sv-row b{color:#E8CB97}
-.sv-light.sv-pain .sv-row b{color:var(--am-700,#7A5527)}
+.sv-dark.sv-pain .sv-row b{color:#c6d3ac}
+.sv-light.sv-pain .sv-row b{color:var(--am-700,#5b6b3a)}
 .sv-pain .sv-badge{font-family:"Montserrat",sans-serif;letter-spacing:.02em}
 .sv-ctas{margin-top:auto;padding-top:10px;display:flex;flex-direction:column;align-items:flex-start;gap:14px}
 .sv-wa{position:relative;z-index:2;display:inline-flex;align-items:center;justify-content:center;gap:9px;width:100%;padding:13px 16px;border-radius:8px;text-decoration:none;
- background-image:linear-gradient(135deg,#D4A65A 0%,#BD8941 45%,#8F622B 100%);color:#fff!important;font:700 13px/1.2 "Montserrat",sans-serif;text-transform:uppercase;letter-spacing:.03em;
- box-shadow:0 10px 20px -12px rgba(143,98,43,.9);transition:filter .2s,transform .2s}
+ background-image:linear-gradient(135deg,#94ac64 0%,#7e9550 45%,#6b7c43 100%);color:#fff!important;font:700 13px/1.2 "Montserrat",sans-serif;text-transform:uppercase;letter-spacing:.03em;
+ box-shadow:0 10px 20px -12px rgba(107,124,67,.9);transition:filter .2s,transform .2s}
 .sv-wa:hover{filter:brightness(.92);transform:translateY(-1px)}
 .sv-wa-ico{width:17px;height:17px;fill:#fff;flex:none}
 .sv-pain .sv-more{margin-top:0;align-self:center}
@@ -60,15 +60,15 @@
 .sv-wa{font-size:12.5px;letter-spacing:.01em;text-align:center;padding:13px 12px}
 
 /* cards de dor: marrom sólido, hierarquia de texto e ícones padronizados */
-.sv-pain.sv-dark{background:#4A331C!important;background-image:none!important}
-.sv-pain .sv-badge{font:600 11.5px/1 "Montserrat",sans-serif!important;letter-spacing:.04em;padding:6px 11px;background:#9C6E32}
+.sv-pain.sv-dark{background:#3a4527!important;background-image:none!important}
+.sv-pain .sv-badge{font:600 11.5px/1 "Montserrat",sans-serif!important;letter-spacing:.04em;padding:6px 11px;background:#77884a}
 .sv-pain .sv-body{gap:16px}
 .sv-pain .sv-body h3{font:600 25px/1.2 "Albert Sans","Inter",sans-serif!important;letter-spacing:-.02em;color:#fff}
-.sv-pain .sv-row{font:400 14.5px/1.6 "Montserrat",sans-serif!important;color:#EADFD1!important}
-.sv-pain .sv-row b{font:600 10.5px/1.2 "Montserrat",sans-serif!important;letter-spacing:.14em;margin-bottom:5px;color:#E1C391!important}
-.sv-pain .sv-more{font:600 13px/1 "Montserrat",sans-serif!important;color:#E1C391!important}
-.sv-pain .sv-top svg{stroke:#E8CB97!important;background:linear-gradient(145deg,rgba(232,203,151,.22) 0%,rgba(232,203,151,.06) 100%)!important;
- border:1px solid rgba(232,203,151,.42)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 10px 22px -12px rgba(0,0,0,.55)!important}
+.sv-pain .sv-row{font:400 14.5px/1.6 "Montserrat",sans-serif!important;color:#e1e8d3!important}
+.sv-pain .sv-row b{font:600 10.5px/1.2 "Montserrat",sans-serif!important;letter-spacing:.14em;margin-bottom:5px;color:#c0cea4!important}
+.sv-pain .sv-more{font:600 13px/1 "Montserrat",sans-serif!important;color:#c0cea4!important}
+.sv-pain .sv-top svg{stroke:#c6d3ac!important;background:linear-gradient(145deg,rgba(198,211,172,.22) 0%,rgba(198,211,172,.06) 100%)!important;
+ border:1px solid rgba(198,211,172,.42)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 10px 22px -12px rgba(0,0,0,.55)!important}
 @media(max-width:767px){.sv-pain .sv-body h3{font-size:22px!important}.sv-pain .sv-row{font-size:14px!important}}
 
 
@@ -77,7 +77,7 @@
 
 /* ícones em imagem (enviados pelo cliente) no mesmo selo dourado */
 .sv-top img.sv-ico{box-sizing:border-box;width:58px;height:58px;padding:12px;border-radius:16px;object-fit:contain;flex:0 0 auto;
- background:linear-gradient(145deg,rgba(232,203,151,.22) 0%,rgba(232,203,151,.06) 100%);border:1px solid rgba(232,203,151,.42);
+ background:linear-gradient(145deg,rgba(198,211,172,.22) 0%,rgba(198,211,172,.06) 100%);border:1px solid rgba(198,211,172,.42);
  box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 10px 22px -12px rgba(0,0,0,.55);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
 .sv-card:hover .sv-top img.sv-ico{transform:translateY(-3px) rotate(-4deg)}
 @media(max-width:767px){.sv-top img.sv-ico{width:52px;height:52px;padding:11px;border-radius:14px}}

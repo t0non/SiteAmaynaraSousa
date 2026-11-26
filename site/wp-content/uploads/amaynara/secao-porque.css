@@ -1,9 +1,9 @@
 /* Seção "Por que você deve ser acompanhado" — layout do site de referência, cores do título na paleta da Amaynara */
-.pq-sec{background:#F4F1EC;padding:64px 20px;font-family:"Inter","Montserrat",sans-serif}
+.pq-sec{background:#f1f4ec;padding:64px 20px;font-family:"Inter","Montserrat",sans-serif}
 .pq-inner{max-width:1110px;margin:0 auto}
 .pq-title{margin:0 0 36px;text-align:center;font:600 36px/1.2 "Inter","Montserrat",sans-serif;letter-spacing:-.04em;color:#1F282E}
 .pq-title span{display:block}
-.pq-l2{display:inline-block!important;margin-top:6px;padding:0 .14em;background:var(--am-700,#7A5527);color:#FFFFFF;font-size:30px}
+.pq-l2{display:inline-block!important;margin-top:6px;padding:0 .14em;background:var(--am-700,#5b6b3a);color:#FFFFFF;font-size:30px}
 .pq-cols{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}
 .pq-col{padding:30px 30px 26px}
 .pq-benefit{background:#F1F7F2;border-radius:10px}
@@ -15,7 +15,7 @@
 .pq-x{stroke:#8E1B1B;stroke-width:3.4;width:30px;height:30px;margin:0 4px}
 .pq-check{stroke:#1E6B4A;stroke-width:2.8}
 .pq-col ul{list-style:none;margin:0;padding:0}
-.pq-col li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px dashed #D9D4CA}
+.pq-col li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px dashed #d4d9ca}
 .pq-benefit li{border-bottom-color:#D3E4D8}
 .pq-col li:last-child{border-bottom:0}
 .pq-col li svg{flex:none;width:17px;height:17px;margin-top:8px;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}

@@ -1,54 +1,54 @@
 /* Blog da Dra. Amaynara Sousa */
-.bl-hero{background-image:linear-gradient(140deg,#6B4A24 0%,#3A2A19 100%);color:#FCF8F2;padding:150px 20px 56px;font-family:"Inter","Montserrat",sans-serif}
+.bl-hero{background-image:linear-gradient(140deg,#4f5e32 0%,#2c3520 100%);color:#f8faf4;padding:150px 20px 56px;font-family:"Inter","Montserrat",sans-serif}
 .bl-inner{max-width:860px;margin:0 auto}
-.bl-bc{font-size:13px;color:#E1C391;margin-bottom:18px}
-.bl-bc a{color:#E1C391;text-decoration:none}
+.bl-bc{font-size:13px;color:#c0cea4;margin-bottom:18px}
+.bl-bc a{color:#c0cea4;text-decoration:none}
 .bl-bc span{margin:0 6px;opacity:.7}
-.bl-kicker{display:inline-block;padding:5px 11px;border-radius:4px;background:rgba(225,195,145,.18);border:1px solid rgba(225,195,145,.5);color:#F3E2C2;font:600 12px/1.2 "Inter",sans-serif;letter-spacing:.03em;margin-bottom:14px}
+.bl-kicker{display:inline-block;padding:5px 11px;border-radius:4px;background:rgba(192,206,164,.18);border:1px solid rgba(192,206,164,.5);color:#dee5d0;font:600 12px/1.2 "Inter",sans-serif;letter-spacing:.03em;margin-bottom:14px}
 .bl-hero h1{margin:0 0 14px;font:700 42px/1.15 "Inter",sans-serif;letter-spacing:-.035em;color:#fff}
-.bl-hero p{margin:0;color:#EADFCF;font-size:17px;line-height:1.6}
-.bl-meta{margin-top:14px!important;font-size:14px!important;color:#D9C7AE!important}
+.bl-hero p{margin:0;color:#e0e7d2;font-size:17px;line-height:1.6}
+.bl-meta{margin-top:14px!important;font-size:14px!important;color:#c9d5b2!important}
 .bl-body{max-width:760px;margin:0 auto;padding:48px 20px 24px;font:400 18px/1.75 "Inter","Montserrat",sans-serif;color:#1F282E}
-.bl-lead{font-size:20px;line-height:1.65;color:#3A3F43;border-left:3px solid var(--am-500,#BD8941);padding-left:18px;margin:0 0 30px}
+.bl-lead{font-size:20px;line-height:1.65;color:#3A3F43;border-left:3px solid var(--am-500,#7e9550);padding-left:18px;margin:0 0 30px}
 .bl-body h2{margin:36px 0 12px;font:700 27px/1.25 "Inter",sans-serif;letter-spacing:-.03em;color:#1F282E}
 .bl-body p{margin:0 0 16px}
 .bl-body ul{margin:0 0 18px;padding:0;list-style:none}
 .bl-body li{position:relative;padding-left:28px;margin:0 0 9px}
-.bl-body li::before{content:"";position:absolute;left:0;top:.62em;width:14px;height:14px;border-radius:50%;background:var(--am-600,#9C6E32) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7'/%3E%3C/svg%3E") center/10px no-repeat}
-.bl-box{margin:34px 0;padding:24px;border-radius:14px;background:#F7F5F1;border:1px solid #ECE6DC}
+.bl-body li::before{content:"";position:absolute;left:0;top:.62em;width:14px;height:14px;border-radius:50%;background:var(--am-600,#77884a) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7'/%3E%3C/svg%3E") center/10px no-repeat}
+.bl-box{margin:34px 0;padding:24px;border-radius:14px;background:#f5f7f1;border:1px solid #e7ecdc}
 .bl-box h3{margin:0 0 8px;font:700 20px/1.3 "Inter",sans-serif}
 .bl-box p{font-size:16px;line-height:1.6;margin:0 0 14px;color:#3A3F43}
 .bl-actions{display:flex;flex-wrap:wrap;gap:12px}
 .bl-btn{display:inline-flex;align-items:center;padding:13px 20px;border-radius:8px;font:600 15px/1 "Inter",sans-serif;text-decoration:none}
-.bl-btn.primary{background-image:var(--am-grad-btn,linear-gradient(135deg,#8F622B,#5E4120));color:#FCF8F2!important;animation:am-pulse 2.8s ease-out infinite}
-.bl-btn.ghost{border:1px solid #CFA463;color:#5E4120!important;background:#fff}
+.bl-btn.primary{background-image:var(--am-grad-btn,linear-gradient(135deg,#6b7c43,#46532c));color:#f8faf4!important;animation:am-pulse 2.8s ease-out infinite}
+.bl-btn.ghost{border:1px solid #95ad67;color:#46532c!important;background:#fff}
 .bl-author{display:flex;gap:16px;align-items:flex-start}
-.bl-author img{width:64px;height:64px;border-radius:50%;object-fit:cover;object-position:50% 20%;flex:none;background:#EDE6DB}
-.bl-faq details{border-bottom:1px solid #E6E0D6;padding:14px 0}
+.bl-author img{width:64px;height:64px;border-radius:50%;object-fit:cover;object-position:50% 20%;flex:none;background:#e7ecdc}
+.bl-faq details{border-bottom:1px solid #e1e6d6;padding:14px 0}
 .bl-faq summary{cursor:pointer;list-style:none;font:600 17px/1.4 "Inter",sans-serif;display:flex;justify-content:space-between;gap:14px}
 .bl-faq summary::-webkit-details-marker{display:none}
-.bl-faq summary::after{content:"+";color:var(--am-600,#9C6E32);font-size:22px;font-weight:400;line-height:1;transition:transform .2s}
+.bl-faq summary::after{content:"+";color:var(--am-600,#77884a);font-size:22px;font-weight:400;line-height:1;transition:transform .2s}
 .bl-faq details[open] summary::after{transform:rotate(45deg)}
 .bl-faq details p{margin:10px 0 0;font-size:16px;color:#3A3F43}
 .bl-note{font-size:13px!important;color:#7A7F83!important;margin-top:28px!important}
 /* listagem */
 .bl-list{max-width:1080px;margin:0 auto;padding:48px 20px 64px;display:grid;grid-template-columns:repeat(3,1fr);gap:22px;font-family:"Inter","Montserrat",sans-serif}
-.bl-card{display:flex;flex-direction:column;gap:10px;padding:24px;border-radius:14px;background:#fff;border:1px solid #ECE6DC;text-decoration:none;color:#1F282E;box-shadow:0 12px 28px -22px rgba(46,34,22,.5);transition:transform .25s,box-shadow .25s,border-color .25s}
-.bl-card:hover{transform:translateY(-3px);border-color:#D9C4A2;box-shadow:0 18px 34px -22px rgba(46,34,22,.6)}
-.bl-card .bl-cat{align-self:flex-start;padding:4px 10px;border-radius:4px;background:var(--am-600,#9C6E32);color:#fff;font:600 12px/1.2 "Inter",sans-serif}
+.bl-card{display:flex;flex-direction:column;gap:10px;padding:24px;border-radius:14px;background:#fff;border:1px solid #e7ecdc;text-decoration:none;color:#1F282E;box-shadow:0 12px 28px -22px rgba(37,44,27,.5);transition:transform .25s,box-shadow .25s,border-color .25s}
+.bl-card:hover{transform:translateY(-3px);border-color:#c4d1aa;box-shadow:0 18px 34px -22px rgba(37,44,27,.6)}
+.bl-card .bl-cat{align-self:flex-start;padding:4px 10px;border-radius:4px;background:var(--am-600,#77884a);color:#fff;font:600 12px/1.2 "Inter",sans-serif}
 .bl-card h2,.bl-card h3{margin:4px 0 0;font:700 20px/1.3 "Inter",sans-serif;letter-spacing:-.02em}
 .bl-card p{margin:0;font-size:15px;line-height:1.55;color:#4A4F53}
-.bl-card .bl-more{margin-top:auto;padding-top:8px;font:600 14px/1 "Inter",sans-serif;color:var(--am-700,#7A5527)}
+.bl-card .bl-more{margin-top:auto;padding-top:8px;font:600 14px/1 "Inter",sans-serif;color:var(--am-700,#5b6b3a)}
 .bl-card small{font-size:13px;color:#7A7F83}
 /* bloco do blog na home */
 .bh-sec{background:#fff;padding:64px 20px 8px;font-family:"Inter","Montserrat",sans-serif}
 .bh-sec .bh-head{max-width:1080px;margin:0 auto;text-align:center}
 .bh-sec h2{margin:0 0 8px;font:700 36px/1.2 "Inter",sans-serif;letter-spacing:-.04em;color:#1F282E}
-.bh-sec h2 span{background:var(--am-700,#7A5527);color:#fff;padding:0 .12em}
+.bh-sec h2 span{background:var(--am-700,#5b6b3a);color:#fff;padding:0 .12em}
 .bh-sec .bh-head p{margin:0;color:#4A4F53;font-size:16px}
 .bh-sec .bl-list{padding-top:28px;padding-bottom:20px}
 .bh-all{text-align:center;padding-bottom:40px;font-family:"Inter",sans-serif}
-.bh-all a{font-weight:600;color:var(--am-700,#7A5527);text-decoration:none;border-bottom:1px solid currentColor}
+.bh-all a{font-weight:600;color:var(--am-700,#5b6b3a);text-decoration:none;border-bottom:1px solid currentColor}
 @media(max-width:1024px){.bl-list{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:767px){.bl-hero{padding:120px 18px 40px}.bl-hero h1{font-size:30px}.bl-body{font-size:17px;padding:34px 18px 10px}.bl-lead{font-size:18px}.bl-body h2{font-size:23px}.bl-list{grid-template-columns:1fr;padding:32px 16px 48px}.bh-sec h2{font-size:28px}}
 
@@ -60,7 +60,7 @@
 .bl-card .bl-cat{margin-top:16px}
 .bl-card .bl-more{margin-bottom:22px}
 .bl-figure{margin:0 0 30px}
-.bl-figure img{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 20px 40px -26px rgba(46,34,22,.6)}
+.bl-figure img{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 20px 40px -26px rgba(37,44,27,.6)}
 .bl-hero-index{padding-bottom:0}
 .bl-inner-photo{max-width:1080px;display:grid;grid-template-columns:1.3fr .7fr;gap:30px;align-items:end}
 .bl-inner-photo > div{padding-bottom:56px}
@@ -72,7 +72,7 @@
 
 /* Página do blog (desktop): mesma foto do hero da home como fundo */
 @media(min-width:768px){
-.bl-hero-index{background:linear-gradient(90deg,rgba(46,34,22,.9) 0%,rgba(46,34,22,.72) 38%,rgba(46,34,22,.15) 62%,rgba(46,34,22,0) 75%),#3A2A19 url("img_hero.jpg") no-repeat 100% 30% / cover!important;padding:170px 20px 90px!important;min-height:560px}
+.bl-hero-index{background:linear-gradient(90deg,rgba(37,44,27,.9) 0%,rgba(37,44,27,.72) 38%,rgba(37,44,27,.15) 62%,rgba(37,44,27,0) 75%),#2c3520 url("blog-hero.webp") no-repeat 100% 0% / cover!important;padding:170px 20px 90px!important;min-height:560px}
 .bl-hero-index .bl-inner-photo{display:block}
 .bl-hero-index .bl-inner-photo > div{max-width:560px;padding-bottom:0}
 .bl-hero-index .bl-hero-photo{display:none!important}
@@ -85,24 +85,24 @@
 
 /* Filtro por assunto */
 .bl-chips{max-width:1080px;margin:0 auto;padding:36px 20px 0;display:flex;flex-wrap:wrap;gap:8px;font-family:"Inter",sans-serif}
-.bl-chips button{border:1px solid #E1D3BD;background:#fff;color:#5E4120;border-radius:999px;padding:8px 14px;font:600 13px/1 "Inter",sans-serif;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
-.bl-chips button:hover{border-color:#CFA463}
-.bl-chips button.on{background:var(--am-700,#7A5527);border-color:var(--am-700,#7A5527);color:#fff}
+.bl-chips button{border:1px solid #d4ddc1;background:#fff;color:#46532c;border-radius:999px;padding:8px 14px;font:600 13px/1 "Inter",sans-serif;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.bl-chips button:hover{border-color:#95ad67}
+.bl-chips button.on{background:var(--am-700,#5b6b3a);border-color:var(--am-700,#5b6b3a);color:#fff}
 .bl-chips + .bl-list{padding-top:24px}
 @media(max-width:767px){.bl-chips{padding:24px 16px 0;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.bl-chips button{flex:none}}
 
 /* Mesma tipografia da home: títulos em Albert Sans, textos em Montserrat */
 .bl-hero,.bl-body,.bl-list,.ct-sec,.bl-chips,.bh-sec{font-family:"Montserrat",sans-serif}
-.bl-hero h1{font:600 46px/1.08 "Albert Sans",sans-serif!important;letter-spacing:-.02em!important;color:#FCF8F2}
-.bl-hero p{font-family:"Montserrat",sans-serif;font-size:18px;line-height:1.5;color:#EEDDC4}
+.bl-hero h1{font:600 46px/1.08 "Albert Sans",sans-serif!important;letter-spacing:-.02em!important;color:#f8faf4}
+.bl-hero p{font-family:"Montserrat",sans-serif;font-size:18px;line-height:1.5;color:#dde4ce}
 .bl-body h2,.bl-box h3,.bl-card h2,.bl-card h3,.ct-intro h2,.ct-card b,.bl-faq summary,.bl-list h2{font-family:"Albert Sans",sans-serif!important;letter-spacing:-.02em}
 .bl-body h2,.ct-intro h2{font-weight:600!important}
 .bl-body,.bl-card p,.ct-intro p,.ct-info dd,.ct-cta p,.bl-box p{font-family:"Montserrat",sans-serif}
 /* Bloco de identidade (nome + CRM/RQE), igual ao hero da home */
 .bl-hero .am-hero-id{display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin:0 0 22px}
-.bl-hero .am-hero-id .am-hero-name{margin:0;font:400 21px/1.35 "Inter","Montserrat",sans-serif;letter-spacing:-.05em;color:#EEDDC4!important}
+.bl-hero .am-hero-id .am-hero-name{margin:0;font:400 21px/1.35 "Inter","Montserrat",sans-serif;letter-spacing:-.05em;color:#dde4ce!important}
 .bl-hero .am-hero-id .am-hero-name span{color:#fff!important}
-.bl-hero .am-hero-id .am-hero-badge{margin:0;padding:5px 12px;border:1px solid rgba(225,195,145,.55)!important;border-radius:15px;background:rgba(46,34,22,.48)!important;color:#FCF8F2!important;font:500 12px/14px "Inter","Montserrat",sans-serif;letter-spacing:-.05em}
+.bl-hero .am-hero-id .am-hero-badge{margin:0;padding:5px 12px;border:1px solid rgba(192,206,164,.55)!important;border-radius:15px;background:rgba(37,44,27,.48)!important;color:#f8faf4!important;font:500 12px/14px "Inter","Montserrat",sans-serif;letter-spacing:-.05em}
 @media(max-width:767px){.bl-hero h1{font-size:34px!important}.bl-hero .am-hero-id .am-hero-name{font-size:17px}.bl-hero p{font-size:16.5px}}
 
 /* Filtros, botões, etiquetas e demais textos do blog/contato na fonte da home (Montserrat) */
@@ -110,30 +110,30 @@
 .bl-chips button{font-weight:600;letter-spacing:-.01em}
 
 /* Botão "Ler artigo" com degradê da marca */
-.bl-card .bl-more{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;margin-top:auto;padding:12px 20px!important;border-radius:8px;background-image:linear-gradient(135deg,#D4A65A 0%,#BD8941 40%,#7A5527 100%);color:#FCF8F2!important;font:700 13px/1 "Montserrat",sans-serif!important;letter-spacing:.06em;text-transform:uppercase;box-shadow:0 10px 22px -12px rgba(94,65,32,.75);transition:transform .2s,box-shadow .2s,filter .2s}
-.bl-card:hover .bl-more{transform:translateY(-2px);filter:brightness(1.08);box-shadow:0 14px 26px -12px rgba(94,65,32,.85)}
+.bl-card .bl-more{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;margin-top:auto;padding:12px 20px!important;border-radius:8px;background-image:linear-gradient(135deg,#94ac64 0%,#7e9550 40%,#5b6b3a 100%);color:#f8faf4!important;font:700 13px/1 "Montserrat",sans-serif!important;letter-spacing:.06em;text-transform:uppercase;box-shadow:0 10px 22px -12px rgba(70,83,44,.75);transition:transform .2s,box-shadow .2s,filter .2s}
+.bl-card:hover .bl-more{transform:translateY(-2px);filter:brightness(1.08);box-shadow:0 14px 26px -12px rgba(70,83,44,.85)}
 
 /* Celular: hero do blog e do contato igual ao da home (img_hero_mobile como fundo, texto escuro sobre véu claro) */
 @media(max-width:767px){
-.bl-hero-index{background:linear-gradient(180deg,rgba(250,244,236,.94) 0%,rgba(250,244,236,.86) 38%,rgba(250,244,236,.35) 52%,rgba(250,244,236,0) 62%),#EDE2D6 url("img_hero_mobile-v2.jpg") no-repeat 50% 100% / 100% auto!important;padding:120px 18px calc(98vw + 24px)!important;min-height:0}
+.bl-hero-index{background:linear-gradient(180deg,#eef2e6 0,rgba(238,242,230,.6) 14vw,rgba(238,242,230,0) 34vw) no-repeat 50% 100% / 100% 146vw,url("blog-hero-mobile.webp") no-repeat 50% 100% / 100% auto,#eef2e6!important;padding:120px 18px 132vw!important;min-height:0}
 .bl-hero-index .bl-hero-photo{display:none!important}
 .bl-hero-index .bl-inner-photo > div{padding-bottom:0}
-.bl-hero-index h1{color:#1F1710!important}
-.bl-hero-index p{color:#3A2E22!important}
-.bl-hero-index .bl-bc,.bl-hero-index .bl-bc a{color:#7A5527!important}
-.bl-hero-index .ct-inline{color:#7A5527!important}
-.bl-hero-index .am-hero-id .am-hero-name{color:#7A5527!important}
-.bl-hero-index .am-hero-id .am-hero-name span{color:#1F1710!important}
-.bl-hero-index .am-hero-id .am-hero-badge{background:rgba(255,255,255,.7)!important;color:#3A2A19!important;border-color:#CFA463!important}
+.bl-hero-index h1{color:#1a1f13!important}
+.bl-hero-index p{color:#2d3324!important}
+.bl-hero-index .bl-bc,.bl-hero-index .bl-bc a{color:#5b6b3a!important}
+.bl-hero-index .ct-inline{color:#5b6b3a!important}
+.bl-hero-index .am-hero-id .am-hero-name{color:#5b6b3a!important}
+.bl-hero-index .am-hero-id .am-hero-name span{color:#1a1f13!important}
+.bl-hero-index .am-hero-id .am-hero-badge{background:rgba(255,255,255,.7)!important;color:#2c3520!important;border-color:#95ad67!important}
 }
 /* "Ler artigo": cor de contraste (escuro + texto dourado) para não se misturar com as etiquetas e capas */
-.bl-card .bl-more{background-image:linear-gradient(135deg,#14100C 0%,#2E2216 55%,#4A3520 100%)!important;color:#F3D9A6!important;border:1px solid rgba(212,166,90,.55);box-shadow:0 10px 22px -12px rgba(20,16,12,.8)}
-.bl-card:hover .bl-more{background-image:linear-gradient(135deg,#D4A65A 0%,#BD8941 50%,#8F622B 100%)!important;color:#fff!important;border-color:transparent}
+.bl-card .bl-more{background-image:linear-gradient(135deg,#10120b 0%,#252c1b 55%,#3b4529 100%)!important;color:#d2dcbd!important;border:1px solid rgba(148,172,100,.55);box-shadow:0 10px 22px -12px rgba(16,18,11,.8)}
+.bl-card:hover .bl-more{background-image:linear-gradient(135deg,#94ac64 0%,#7e9550 50%,#6b7c43 100%)!important;color:#fff!important;border-color:transparent}
 /* "Ler artigo": dourado, centralizado, sem seta */
-.bl-card .bl-more{align-self:center!important;justify-content:center;min-width:180px;background-image:linear-gradient(135deg,#D4A65A 0%,#BD8941 45%,#8F622B 100%)!important;color:#fff!important;border:0!important;box-shadow:0 10px 22px -12px rgba(143,98,43,.8)!important}
-.bl-card:hover .bl-more{background-image:linear-gradient(135deg,#BD8941 0%,#8F622B 55%,#5E4120 100%)!important;color:#fff!important}
+.bl-card .bl-more{align-self:center!important;justify-content:center;min-width:180px;background-image:linear-gradient(135deg,#94ac64 0%,#7e9550 45%,#6b7c43 100%)!important;color:#fff!important;border:0!important;box-shadow:0 10px 22px -12px rgba(107,124,67,.8)!important}
+.bl-card:hover .bl-more{background-image:linear-gradient(135deg,#7e9550 0%,#6b7c43 55%,#46532c 100%)!important;color:#fff!important}
 /* Etiqueta de categoria no topo dos artigos: mesmo design do selo CRM/RQE */
-.bl-hero .bl-kicker{display:inline-block;padding:5px 12px!important;border:1px solid rgba(225,195,145,.55)!important;border-radius:15px!important;background:rgba(46,34,22,.48)!important;color:#FCF8F2!important;font:500 12px/14px "Inter","Montserrat",sans-serif!important;letter-spacing:-.05em!important;text-transform:none;margin-bottom:16px}
+.bl-hero .bl-kicker{display:inline-block;padding:5px 12px!important;border:1px solid rgba(192,206,164,.55)!important;border-radius:15px!important;background:rgba(37,44,27,.48)!important;color:#f8faf4!important;font:500 12px/14px "Inter","Montserrat",sans-serif!important;letter-spacing:-.05em!important;text-transform:none;margin-bottom:16px}
 
 /* Logo branca no header quando o hero é escuro (artigos do blog no celular; listagem/contato/onde atendemos no tablet) */
 @media(max-width:1024px){
@@ -145,9 +145,9 @@
 }
 
 /* FAQ dos artigos no mesmo design do FAQ da home */
-.bl-faq-title span{background:var(--am-700,#7A5527);color:#fff;padding:0 .12em}
-.bl-faq details{background:#FBF9F6;border:1px solid #ECE6DC!important;border-radius:10px;padding:0 20px!important;margin-bottom:10px;transition:border-color .2s}
-.bl-faq details[open]{background:#fff;border-color:#D9C4A2!important;box-shadow:0 12px 26px -20px rgba(46,34,22,.45)}
+.bl-faq-title span{background:var(--am-700,#5b6b3a);color:#fff;padding:0 .12em}
+.bl-faq details{background:#f9fbf6;border:1px solid #e7ecdc!important;border-radius:10px;padding:0 20px!important;margin-bottom:10px;transition:border-color .2s}
+.bl-faq details[open]{background:#fff;border-color:#c4d1aa!important;box-shadow:0 12px 26px -20px rgba(37,44,27,.45)}
 .bl-faq summary{padding:18px 0;align-items:center;font-family:"Inter","Montserrat",sans-serif!important;font-weight:600;font-size:17px;letter-spacing:-.04em!important}
 .bl-faq details p{margin:0 0 18px!important;line-height:1.6}
 @media(max-width:767px){.bl-faq summary{font-size:16px}}

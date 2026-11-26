@@ -1,37 +1,37 @@
-/* Paleta Dra. Amaynara Sousa — derivada do dourado da logo (#BD8941).
+/* Paleta Dra. Amaynara Sousa — derivada do dourado da logo (#7e9550).
    Todas as cores do site foram mapeadas para esta escala. Ajuste aqui. */
 :root{
-  --am-50:#FCF8F2;  /* fundo mais claro */
-  --am-100:#F6EEE2; /* fundo de seção */
-  --am-200:#EEDDC4; /* bordas, caixas */
-  --am-300:#E1C391; /* detalhes claros */
-  --am-400:#CFA463; /* dourado claro */
-  --am-500:#BD8941; /* dourado da logo */
-  --am-600:#9C6E32; /* dourado escuro */
-  --am-700:#7A5527; /* marrom (botões, cards) */
-  --am-800:#573C1D; /* marrom profundo */
-  --am-900:#2E2216; /* texto */
+  --am-50:#f8faf4;  /* fundo mais claro */
+  --am-100:#eef2e6; /* fundo de seção */
+  --am-200:#dde4ce; /* bordas, caixas */
+  --am-300:#c0cea4; /* detalhes claros */
+  --am-400:#95ad67; /* dourado claro */
+  --am-500:#7e9550; /* dourado da logo */
+  --am-600:#77884a; /* dourado escuro */
+  --am-700:#5b6b3a; /* marrom (botões, cards) */
+  --am-800:#414d29; /* marrom profundo */
+  --am-900:#252c1b; /* texto */
 
-  --am-grad-gold:linear-gradient(135deg,#D9B273 0%,#BD8941 48%,#8C6230 100%);
-  --am-grad-btn:linear-gradient(135deg,#8F622B 0%,#5E4120 100%);
-  --am-grad-btn-hover:linear-gradient(135deg,#A97736 0%,#7A5527 100%);
-  --am-grad-deep:linear-gradient(140deg,#6B4A24 0%,#3A2A19 100%);
-  --am-grad-soft:linear-gradient(180deg,#FCF8F2 0%,#F3E6D2 100%);
-  --am-grad-line:linear-gradient(90deg,transparent,#CFA463,transparent);
+  --am-grad-gold:linear-gradient(135deg,#a0b576 0%,#7e9550 48%,#6a7a42 100%);
+  --am-grad-btn:linear-gradient(135deg,#6b7c43 0%,#46532c 100%);
+  --am-grad-btn-hover:linear-gradient(135deg,#6e8246 0%,#5b6b3a 100%);
+  --am-grad-deep:linear-gradient(140deg,#4f5e32 0%,#2c3520 100%);
+  --am-grad-soft:linear-gradient(180deg,#f8faf4 0%,#e5ebda 100%);
+  --am-grad-line:linear-gradient(90deg,transparent,#95ad67,transparent);
 }
 ::selection{background:var(--am-300);color:var(--am-900)}
 
 /* Botões: degradê marrom-dourado com contraste AA para texto claro */
-.elementor-button,.elementor-button:visited{background-image:var(--am-grad-btn)!important;background-color:var(--am-700)!important;color:var(--am-50)!important;border:0!important;box-shadow:0 6px 18px -8px rgba(46,34,22,.55);transition:filter .25s,transform .25s,box-shadow .25s}
-.elementor-button:hover,.elementor-button:focus-visible{background-image:var(--am-grad-btn-hover)!important;color:#fff!important;transform:translateY(-1px);box-shadow:0 10px 22px -10px rgba(46,34,22,.6)}
+.elementor-button,.elementor-button:visited{background-image:var(--am-grad-btn)!important;background-color:var(--am-700)!important;color:var(--am-50)!important;border:0!important;box-shadow:0 6px 18px -8px rgba(37,44,27,.55);transition:filter .25s,transform .25s,box-shadow .25s}
+.elementor-button:hover,.elementor-button:focus-visible{background-image:var(--am-grad-btn-hover)!important;color:#fff!important;transform:translateY(-1px);box-shadow:0 10px 22px -10px rgba(37,44,27,.6)}
 .elementor-button .elementor-button-text{color:inherit!important}
 
 /* Faixa "Atendimento particular presencial e online" */
 .elementor-385 .elementor-element.elementor-element-90c3364{background-image:var(--am-grad-gold)!important}
-.elementor-385 .elementor-element.elementor-element-90c3364 .elementor-heading-title{color:var(--am-50)!important;text-shadow:0 1px 2px rgba(46,34,22,.35)}
+.elementor-385 .elementor-element.elementor-element-90c3364 .elementor-heading-title{color:var(--am-50)!important;text-shadow:0 1px 2px rgba(37,44,27,.35)}
 
 /* Cards da seção Diferenciais */
-.dv-sec .dv-card{background-image:var(--am-grad-deep)!important;box-shadow:0 14px 30px -18px rgba(46,34,22,.6)}
+.dv-sec .dv-card{background-image:var(--am-grad-deep)!important;box-shadow:0 14px 30px -18px rgba(37,44,27,.6)}
 .dv-sec .dv-card .elementor-icon svg{fill:var(--am-300)!important}
 .dv-sec{--dv-bg:var(--am-50);--dv-box:var(--am-100);--dv-ink:var(--am-900);--dv-card:var(--am-700);--dv-card-ink:var(--am-50);--dv-card-muted:var(--am-200);--dv-accent:var(--am-600)}
 .dv-sec .elementor-element.elementor-element-32e621b{background-image:var(--am-grad-soft)}
@@ -43,7 +43,7 @@
 
 /* Hero (desktop): texto claro sobre a foto escura, com véu em degradê para contraste */
 @media(min-width:1025px){
-.elementor-385 .elementor-element.elementor-element-fd848fb::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(46,34,22,.72) 0%,rgba(46,34,22,.45) 38%,rgba(46,34,22,0) 62%);pointer-events:none;z-index:0}
+.elementor-385 .elementor-element.elementor-element-fd848fb::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(37,44,27,.72) 0%,rgba(37,44,27,.45) 38%,rgba(37,44,27,0) 62%);pointer-events:none;z-index:0}
 .elementor-385 .elementor-element.elementor-element-fd848fb > *{position:relative;z-index:1}
 .elementor-385 .elementor-element.elementor-element-fd848fb .elementor-heading-title{color:var(--am-50)!important}
 .elementor-385 .elementor-element.elementor-element-fd848fb .elementor-widget-text-editor,.elementor-385 .elementor-element.elementor-element-fd848fb .elementor-widget-text-editor p{color:var(--am-200)!important}
@@ -53,10 +53,10 @@
 
 /* Blocos dourados com texto claro: degradês mais profundos (contraste AA) */
 .elementor-385 .elementor-element.elementor-element-10a8b60,
-.elementor-385 .elementor-element.elementor-element-97f8234{background-image:linear-gradient(135deg,#8C6230 0%,#6B4A24 45%,#3A2A19 100%)!important}
+.elementor-385 .elementor-element.elementor-element-97f8234{background-image:linear-gradient(135deg,#6a7a42 0%,#4f5e32 45%,#2c3520 100%)!important}
 .elementor-385 .elementor-element.elementor-element-0a51fc6,
 .elementor-385 .elementor-element.elementor-element-18df29a,
-.elementor-385 .elementor-element.elementor-element-51935e4{background-image:var(--am-grad-deep)!important;box-shadow:0 14px 30px -18px rgba(46,34,22,.6)}
+.elementor-385 .elementor-element.elementor-element-51935e4{background-image:var(--am-grad-deep)!important;box-shadow:0 14px 30px -18px rgba(37,44,27,.6)}
 /* botões dentro de blocos escuros: degradê dourado com texto escuro */
 .elementor-385 .elementor-element-10a8b60 .elementor-button,
 .elementor-385 .elementor-element-97f8234 .elementor-button{background-image:var(--am-grad-gold)!important;color:var(--am-900)!important}
@@ -78,11 +78,11 @@ img.am-logo-footer{width:320px!important}
 .am-hero-id .am-hero-name{margin:0;font:400 21px/1.35 "Inter","Montserrat",sans-serif;letter-spacing:-.05em;color:var(--am-200)}
 .am-hero-id .am-hero-name span{color:#fff}
 .am-hero-id .am-hero-name strong{font-weight:700}
-.am-hero-id .am-hero-badge{margin:0;display:inline-block;padding:5px 12px;border:1px solid rgba(225,195,145,.55);border-radius:15px;background:rgba(46,34,22,.48);color:var(--am-50);font:500 12px/14px "Inter","Montserrat",sans-serif;letter-spacing:-.05em;backdrop-filter:blur(4px)}
+.am-hero-id .am-hero-badge{margin:0;display:inline-block;padding:5px 12px;border:1px solid rgba(192,206,164,.55);border-radius:15px;background:rgba(37,44,27,.48);color:var(--am-50);font:500 12px/14px "Inter","Montserrat",sans-serif;letter-spacing:-.05em;backdrop-filter:blur(4px)}
 @media(max-width:1024px){
   .am-hero-id .am-hero-name{color:var(--am-700);font-size:18px}
   .am-hero-id .am-hero-name span{color:var(--am-900)}
-  .am-hero-id .am-hero-badge{background:rgba(122,85,39,.08);border-color:var(--am-400);color:var(--am-800)}
+  .am-hero-id .am-hero-badge{background:rgba(91,107,58,.08);border-color:var(--am-400);color:var(--am-800)}
 }
 @media(min-width:1025px){.am-hero-id .am-hero-name{white-space:nowrap}}
 
@@ -120,7 +120,7 @@ html,body,body.elementor-default,body[class*="elementor-page"]{background:#FFFFF
 @keyframes am-fade{from{opacity:0}to{opacity:1}}
 @keyframes am-zoom{from{transform:scale(1.06)}to{transform:scale(1)}}
 @keyframes am-shine{0%{transform:translateX(-120%) skewX(-20deg)}60%,100%{transform:translateX(260%) skewX(-20deg)}}
-@keyframes am-glow{0%,100%{box-shadow:0 0 0 0 rgba(225,195,145,0)}50%{box-shadow:0 0 0 4px rgba(225,195,145,.18)}}
+@keyframes am-glow{0%,100%{box-shadow:0 0 0 0 rgba(192,206,164,0)}50%{box-shadow:0 0 0 4px rgba(192,206,164,.18)}}
 
 /* o container do texto não usa mais o fadeIn do Elementor (deixava o hero vazio por alguns segundos) */
 .elementor-385 .elementor-element.elementor-element-5541311{visibility:visible!important;animation:none!important;opacity:1!important}
@@ -154,7 +154,7 @@ html,body,body.elementor-default,body[class*="elementor-page"]{background:#FFFFF
 }
 
 /* Caixa de apresentação: bloco cinza preenchido, como no site de referência */
-.dv-sec .elementor-element.elementor-element-dc8c00b{background:#F2F0EB!important;border:0!important;border-radius:0!important;padding:22px 30px!important}
+.dv-sec .elementor-element.elementor-element-dc8c00b{background:#f0f2eb!important;border:0!important;border-radius:0!important;padding:22px 30px!important}
 
 /* Cards Diferenciais: ícone e título brancos, texto cinza claro (como na referência) */
 .dv-sec .dv-card .elementor-icon,.dv-sec .dv-card .elementor-icon svg{color:#FFFFFF!important;fill:#FFFFFF!important}
@@ -174,16 +174,16 @@ a[href="#facebook"]{display:none!important}
 @keyframes am-menu-in{from{opacity:0;transform:translateY(-10px)}to{opacity:1;transform:none}}
 .elementor-menu-toggle{border-radius:10px!important;transition:background .25s,transform .2s}
 .elementor-menu-toggle:active{transform:scale(.95)}
-nav.elementor-nav-menu--dropdown.elementor-nav-menu__container{background:#FFFCF8!important;border-top:1px solid #EFE6D8;border-radius:0 0 20px 20px;box-shadow:0 30px 50px -24px rgba(46,34,22,.5);padding:6px 22px 22px!important}
+nav.elementor-nav-menu--dropdown.elementor-nav-menu__container{background:#FFFCF8!important;border-top:1px solid #e6ecdb;border-radius:0 0 20px 20px;box-shadow:0 30px 50px -24px rgba(37,44,27,.5);padding:6px 22px 22px!important}
 .elementor-menu-toggle.elementor-active + nav.elementor-nav-menu--dropdown{animation:am-menu-in .35s cubic-bezier(.2,.7,.2,1) both}
-nav.elementor-nav-menu--dropdown li{border:0!important;border-bottom:1px solid #F0E7DA!important}
+nav.elementor-nav-menu--dropdown li{border:0!important;border-bottom:1px solid #e8eddd!important}
 nav.elementor-nav-menu--dropdown li:last-child,nav.elementor-nav-menu--dropdown li.am-menu-cta{border-bottom:0!important}
-nav.elementor-nav-menu--dropdown a.elementor-item{display:flex!important;align-items:center;justify-content:space-between;padding:17px 4px!important;background:transparent!important;color:#2E2216!important;font:600 15px/1.2 "Inter","Montserrat",sans-serif!important;letter-spacing:.06em;text-transform:uppercase;transition:color .2s,padding .2s}
-nav.elementor-nav-menu--dropdown a.elementor-item::after{content:"›";font-size:22px;font-weight:400;line-height:1;color:var(--am-500,#BD8941);transition:transform .2s}
-nav.elementor-nav-menu--dropdown a.elementor-item:hover,nav.elementor-nav-menu--dropdown a.elementor-item:focus{color:var(--am-700,#7A5527)!important;padding-left:10px!important}
+nav.elementor-nav-menu--dropdown a.elementor-item{display:flex!important;align-items:center;justify-content:space-between;padding:17px 4px!important;background:transparent!important;color:#252c1b!important;font:600 15px/1.2 "Inter","Montserrat",sans-serif!important;letter-spacing:.06em;text-transform:uppercase;transition:color .2s,padding .2s}
+nav.elementor-nav-menu--dropdown a.elementor-item::after{content:"›";font-size:22px;font-weight:400;line-height:1;color:var(--am-500,#7e9550);transition:transform .2s}
+nav.elementor-nav-menu--dropdown a.elementor-item:hover,nav.elementor-nav-menu--dropdown a.elementor-item:focus{color:var(--am-700,#5b6b3a)!important;padding-left:10px!important}
 nav.elementor-nav-menu--dropdown a.elementor-item:hover::after{transform:translateX(3px)}
 nav.elementor-nav-menu--dropdown li.am-menu-cta{padding-top:16px}
-nav.elementor-nav-menu--dropdown li.am-menu-cta a.elementor-item{justify-content:center;gap:10px;border-radius:10px;padding:16px!important;background-image:var(--am-grad-btn,linear-gradient(135deg,#8F622B,#5E4120))!important;color:#FCF8F2!important;letter-spacing:.04em;box-shadow:0 10px 22px -12px rgba(46,34,22,.6)}
+nav.elementor-nav-menu--dropdown li.am-menu-cta a.elementor-item{justify-content:center;gap:10px;border-radius:10px;padding:16px!important;background-image:var(--am-grad-btn,linear-gradient(135deg,#6b7c43,#46532c))!important;color:#f8faf4!important;letter-spacing:.04em;box-shadow:0 10px 22px -12px rgba(37,44,27,.6)}
 nav.elementor-nav-menu--dropdown li.am-menu-cta a.elementor-item::after{content:none}
 nav.elementor-nav-menu--dropdown li.am-menu-cta a.elementor-item::before{content:"";width:18px;height:18px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.1c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.7 12.7-12.6C28.7 8.6 23 3 16 3z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.1c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.7 12.7-12.6C28.7 8.6 23 3 16 3z'/%3E%3C/svg%3E") center/contain no-repeat}
 @media(min-width:1025px){nav.elementor-nav-menu--main li.am-menu-cta{display:none}}
@@ -216,12 +216,12 @@ nav.elementor-nav-menu--dropdown li.am-menu-cta a.elementor-item::before{content
 
 /* Rodapé: crédito Top Marketing BH */
 .am-credit{display:block;margin-top:8px;font-size:12px;letter-spacing:.02em;opacity:.85}
-.am-credit a{color:var(--am-600,#9C6E32)!important;font-weight:600;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:1px;transition:color .2s}
-.am-credit a:hover{color:var(--am-800,#573C1D)!important}
+.am-credit a{color:var(--am-600,#77884a)!important;font-weight:600;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:1px;transition:color .2s}
+.am-credit a:hover{color:var(--am-800,#414d29)!important}
 
 /* Crédito Top Marketing BH — linha própria, centralizada, com o logo */
-.am-credit-bar{display:flex;justify-content:center;padding:14px 16px 22px;border-top:1px solid #F0E9DE;background:#fff}
+.am-credit-bar{display:flex;justify-content:center;padding:14px 16px 22px;border-top:1px solid #eaefdf;background:#fff}
 .am-credit-bar a{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font:400 13px/1.2 "Inter","Montserrat",sans-serif;color:#6B6F73!important;transition:color .2s}
-.am-credit-bar a b{font-weight:600;color:var(--am-700,#7A5527)}
+.am-credit-bar a b{font-weight:600;color:var(--am-700,#5b6b3a)}
 .am-credit-bar a:hover b{text-decoration:underline;text-underline-offset:3px}
 .am-credit-bar img{width:28px;height:28px;border-radius:7px;display:block}
