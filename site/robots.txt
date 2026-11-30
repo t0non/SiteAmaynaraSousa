@@ -19,7 +19,7 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
-# Ao publicar: Sitemap: https://DOMINIO-FINAL/sitemap.xml
+Sitemap: https://www.draamaynarasousa.com.br/sitemap.xml
 
 # Painel e funções internas (não indexar)
 User-agent: *
